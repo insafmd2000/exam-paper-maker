@@ -1,0 +1,10 @@
+# school: Sunrise Public School
+# exam: Unit Test / इकाई परीक्षा
+# class: 8
+# subject: Mathematics / गणित
+# duration: 1 hour / 1 घंटा
+# instruction: All questions are compulsory. / सभी प्रश्न अनिवार्य हैं।
+mcq | 1 | easy | 7 x 8 = ? | 54; 56; 63; 48 | 56
+mcq | 1 | medium | Square root of 144 is / 144 का वर्गमूल है | 12; 14; 16; 24 | 12
+short | 2 | easy | What is a prime number? / अभाज्य संख्या किसे कहते हैं? | | A number with only two factors: 1 and itself. / वह संख्या जिसके केवल दो गुणनखंड हों: 1 और स्वयं।
+long | 5 | medium | Prove that the sum of angles of a triangle is 180 degrees. / सिद्ध कीजिए कि त्रिभुज के कोणों का योग 180 डिग्री होता है। | | Draw a line parallel to the base through the apex and use alternate angles. / शीर्ष से आधार के समांतर रेखा खींचकर एकांतर कोणों का प्रयोग करें।
