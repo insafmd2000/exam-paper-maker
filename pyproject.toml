@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exam-paper-maker"
+version = "0.1.0"
+description = "Generate printable question papers and answer keys (Hindi/English) from a JSON or text question bank"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mohd Insaf", email = "insafmd2000@gmail.com" }]
+keywords = ["exam", "question-paper", "teachers", "hindi", "education", "cli"]
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License"]
+
+[project.urls]
+Homepage = "https://github.com/insafmd2000/exam-paper-maker"
+Repository = "https://github.com/insafmd2000/exam-paper-maker"
+
+[project.scripts]
+exam-paper-maker = "exam_paper_maker.cli:main"
+
+[tool.setuptools]
+packages = ["exam_paper_maker"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
